@@ -101,6 +101,6 @@ git push -u origin main
 
 ## Updating the site later
 
-- **When the game goes live:** replace the "Coming soon to Meta Horizon Store" badge in `index.html` (hero and Platform section) with a link to your store page. Search for `Coming soon`.
+- **Store link and price:** the game is live on the Meta Horizon Store (released 2026-12-05). The store URL appears in `index.html` (nav, hero, Platform section, footer and the JSON-LD `offers` block). If the price changes, search `index.html` for `9.99`.
 - **Text:** edit `index.html` and upload the changed file.
 - **Images:** keep the same file names in `assets/img/` so no HTML changes are needed.
